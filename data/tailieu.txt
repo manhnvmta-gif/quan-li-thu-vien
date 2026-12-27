@@ -1,0 +1,8 @@
+GiaoTrinh|GT001|Giai tich 1|Nguyen Dinh Tri|Toan hoc|2020|85000|12|Giai tich|5
+GiaoTrinh|GT002|Lap trinh huong doi tuong C++|Bo mon CNPM|Tin hoc|2024|120000|25|Lap trinh HDT|2
+GiaoTrinh|GT003|Dai so tuyen tinh|Nguyen Huu Viet Hung|Toan hoc|2019|70000|8|Dai so|3
+SachThamKhao|ST001|Clean Code|Robert C. Martin|Cong nghe phan mem|2008|350000|30|Ky thuat phan mem|Tieng Anh
+SachThamKhao|ST002|Cau truc du lieu va giai thuat|Do Xuan Loi|Tin hoc|2015|95000|18|Thuat toan|Tieng Viet
+SachThamKhao|ST003|Design Patterns|Gamma, Helm, Johnson, Vlissides|Cong nghe phan mem|1994|420000|9|Thiet ke phan mem|Tieng Anh
+TapChiChuyenNganh|TC001|Tap chi Tin hoc va Dieu khien|Vien Han lam KHCN VN|Tap chi|2025|60000|4|3|41|1813-9663|Tin hoc
+TapChiChuyenNganh|TC002|Tap chi Vat ly|Hoi Vat ly Viet Nam|Tap chi|2024|55000|2|2|34|0868-3166|Vat ly

@@ -1,0 +1,2 @@
+NV001|Pham Thu Ha|0977000111|Thu thu|9000000|2
+NV002|Do Minh Khoa|0977000222|Quan ly kho|11000000|0
